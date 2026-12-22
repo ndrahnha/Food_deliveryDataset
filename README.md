@@ -10,13 +10,8 @@ Predictive Modelling, Projection & Interactive Dashboard for **CSC4600 Data Mini
 
 ## Repository Layout
 
-```text
 .
 ├── README.md
-├── docs/
-│   ├── data_card.md
-│   └── meeting_notes.md
-├── src/
-│   └── data_pipeline.py
-└── notebooks/
-    └── 01_data_audit_and_pipeline.ipynb
+├── data_card.md
+├── data_pipeline.py
+└── notebooks_01_data_audit_and_pipeline.ipynb
